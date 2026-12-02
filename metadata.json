@@ -1,0 +1,6 @@
+{
+  "name": "Happy 18th Birthday, Jojamma",
+  "description": "An interactive 10-level magical 18th birthday adventure created especially for Jojamma by Jaswanth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
